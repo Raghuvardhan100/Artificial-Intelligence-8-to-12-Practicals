@@ -1,0 +1,1 @@
+# Artificial-Intelligence-8-to-12-Practicals
